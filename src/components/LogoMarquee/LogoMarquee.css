@@ -1,0 +1,61 @@
+/*logo marquee*/
+
+.marquee {
+  width: 100%;
+  overflow: hidden;
+  background: #f7f4ef;
+  border-top: 1px solid  #111;
+  border-bottom: 1px solid #111;
+  padding:30px 30px ;
+  font-family: 'Arial', Helvetica, sans-serif;
+}
+
+.marquee-inner {
+  display: flex;
+  flex-wrap: nowrap;
+  width: max-content;
+  animation: marquee 10s linear infinite;
+}
+
+.marquee-content {
+  display: flex;
+  flex-wrap: nowrap;
+}
+
+.marquee-content span {
+  font-size: 4.5rem;
+  font-weight: 800;
+  margin-right: 6rem;
+  white-space: nowrap;
+  line-height: 1;
+  color: #000;
+}
+
+.marquee-content .outline {
+  color: transparent;
+  -webkit-text-stroke: 1.5px rgba(0, 0, 0, 0.25);
+}
+
+
+
+
+
+@keyframes marquee {
+ 0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+@media (max-width: 768px) {
+  .marquee-inner {
+    animation-duration: 12s;
+  }
+
+  .marquee-content span {
+    font-size: 2.8rem;
+    margin-right: 3rem;
+  }
+}

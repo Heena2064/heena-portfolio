@@ -1,0 +1,90 @@
+/* FINAL CTA SECTION */
+.final-cta {
+  min-height: 100vh;
+  width: 100%;
+  background: linear-gradient(135deg, #4a4a4a, #5c5c5c);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 40px 20px;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.final-cta-content {
+  max-width: 900px;
+  text-align: center;
+  color: #f4f1eb;
+}
+
+/* Heading */
+.final-cta-content h1 {
+  font-size: clamp(2.5rem, 6vw, 4.5rem);
+  font-weight: 800;
+  letter-spacing: 2px;
+  margin-bottom: 30px;
+}
+
+/* Subtitle */
+.final-cta-content p {
+  font-size: clamp(1rem, 2.2vw, 1.3rem);
+  font-style: italic;
+  color: #e6e2d9;
+  line-height: 1.7;
+  margin-bottom: 40px;
+}
+
+/* Buttons */
+.final-cta-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.cta-btn {
+  padding: 14px 30px;
+  font-size: 0.95rem;
+  font-weight: 600;
+  letter-spacing: 1px;
+  cursor: pointer;
+  border: none;
+  transition: all 0.3s ease;
+}
+
+/* Primary */
+.cta-btn.primary {
+  background-color: #f4f1eb;
+  color: #333;
+}
+
+.cta-btn.primary:hover {
+  background-color: #ddd8ce;
+}
+
+/* Secondary */
+.cta-btn.secondary {
+  background: transparent;
+  color: #f4f1eb;
+  border: 1px solid rgba(255, 255, 255, 0.4);
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.cta-btn.secondary:hover {
+  background-color: rgba(255, 255, 255, 0.1);
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+  .final-cta-buttons {
+    flex-direction: column;
+  }
+
+  .cta-btn {
+    width: 100%;
+    max-width: 260px;
+  }
+}
+
+
