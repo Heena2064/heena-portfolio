@@ -149,11 +149,11 @@
   }
 
   .hero-title {
-    font-size: 50px;
+    font-size: 80px;
   }
 
   .hero-desc {
-    font-size: 15px;
+    font-size: 25px;
   }
 
   .hero-btn {
@@ -163,6 +163,7 @@
 
   .hero-right img {
     width: 100%;
+    
   }
 
   .hero-card {
