@@ -1,6 +1,4 @@
-/* ================================
-   PROJECTS PAGE
-================================ */
+
 
 /* ================================
    PROJECTS PAGE
@@ -8,7 +6,8 @@
 
 .projects-page {
   background-color: #f7f5ef;
-  padding: 100px 8vw;
+  padding: 170px 80px 50px 70px;
+ 
   font-family: Arial, Helvetica, sans-serif;
   
 }
@@ -17,10 +16,11 @@
 .projects-header {
   max-width: 900px;
   margin-bottom: 80px;
+ 
 }
 
 .projects-header h1 {
-  font-size: clamp(40px, 6vw, 72px);
+  font-size: 70px;
   font-weight: 700;
   letter-spacing: -1px;
   margin-bottom: 20px;
@@ -67,13 +67,13 @@
 }
 
 /* Content */
-.project-content {
+.project-content2 {
   flex: 1;
   
 }
 
-.project-content h2 {
-  font-size: clamp(28px, 4vw, 42px);
+.project-content2 h2 {
+  font-size: 40px;
   font-weight: 700;
   margin-bottom: 16px;
   font-family: "Arial", Helvetica, sans-serif;
@@ -180,5 +180,67 @@
 
   .project-desc {
     font-size: 15px;
+  }
+}
+
+/* ===============================
+   COLLABORATION SECTION
+================================ */
+
+.collab-section {
+  background-color: #f7f5ef;
+  padding: 140px 20px;
+  text-align: center;
+  border-top: 1px solid black;
+  border-bottom: 1px solid black;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.collab-title {
+  font-size: 46px;
+  font-weight: 600;
+  letter-spacing: 1px;
+  margin-bottom: 18px;
+  color: #000;
+}
+
+.collab-subtitle {
+  font-size: 16px;
+  font-style: italic;
+  color: #555;
+  max-width: 620px;
+  margin: 0 auto 40px;
+  line-height: 1.6;
+}
+
+.collab-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 14px 34px;
+  border: 1px solid #000;
+  color: #000;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 500;
+  transition: all 0.3s ease;
+  border-radius: 10px;
+}
+
+.collab-btn:hover {
+  background-color: #000;
+  color: #fff;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .collab-title {
+    font-size: 34px;
+  }
+}
+
+@media (max-width: 480px) {
+  .collab-title {
+    font-size: 28px;
   }
 }

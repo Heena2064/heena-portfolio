@@ -1,14 +1,15 @@
 /* ===== Skills Page ===== */
 .skills-page {
   background: #f8f5ef;
-  padding: 80px 6%;
+  padding: 150px 6%;
+  padding-left: 45px;
   font-family: Arial, Helvetica, sans-serif;
   color: #111;
 }
 
 /* Header */
 .skills-header h1 {
-  font-size: 56px;
+  font-size: 65px;
   font-weight: 750;
   margin-bottom: 10px;
   font-family: Arial, Helvetica, sans-serif;

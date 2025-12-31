@@ -29,7 +29,7 @@ const Hero = () => {
            
           <div className='hero-card'>
             <p className='card-label'> LATEST BUILD</p>
-            <p className='card-title'> ShivMedicos - Online <br/> Pharmacy
+            <p className='card-title'> ShivMedicos - Online <br/> Pharmacy 
             </p>
             
           </div>
